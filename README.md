@@ -1,8 +1,6 @@
 <div align="center">
 <img src="banner.png" alt="Mahmoud Mansour — Data Science, AI & Automation Engineer" width="100%">
 
-# Mahmoud Mansour
-
 **Data Science, AI & Automation Engineer** · Alexandria, Egypt
 
 Fourth-year Data Science & AI student at Alexandria National University, graduating 2027.
