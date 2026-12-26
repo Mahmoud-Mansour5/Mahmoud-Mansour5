@@ -1,23 +1,74 @@
-<h1 align="center">Hi 👋, I'm Mahmoud Mansour</h1>
-<h3 align="center">🎓 Data Science & Artificial Intelligence Student (2023–2027) Alexandria National University – Faculty of Data Science & AI 💻 Passionate about AI Engineering and Data Analysis | 🚀 Striving to build intelligent solutions that create real impact</h3>
+<div align="center">
+<img src="banner.png" alt="Mahmoud Mansour — Data Science, AI & Automation Engineer" width="100%">
 
-- 🌱 I’m currently learning **Machine Learning , Artificial Intelligence , Deep Learning , Data Analysis , Data Engineering**
+# Mahmoud Mansour
 
-- 👨‍💻 All of my projects are available at [https://github.com/Mahmoud-Mansour5](https://github.com/Mahmoud-Mansour5)
+**Data Science, AI & Automation Engineer** · Alexandria, Egypt
 
-- 📫 How to reach me **mahmoudmansour552015@gmail.com**
+Fourth-year Data Science & AI student at Alexandria National University, graduating 2027.
+I build machine-learning systems end to end: Arabic NLP, computer vision, anomaly detection,
+and the web apps that put them in front of people.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/mahmoud-mansour5" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="mahmoud-mansour5" height="30" width="40" /></a>
-<a href="https://kaggle.com/mahmoud5mansour" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="mahmoud5mansour" height="30" width="40" /></a>
-</p>
+[**Portfolio**](https://mahmoud-mansour5.github.io/portfolio/) ·
+[LinkedIn](https://linkedin.com/in/mahmoud-mansour5) ·
+[Kaggle](https://kaggle.com/mahmoud5mansour) ·
+[Email](mailto:mahmoudmansour552015@gmail.com)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
-📜 Certifications
-Certificate	Image	Certificate	Image
-Data Analysis – Microsoft	<img src="certificates/Data Analysis _ Microsoft.jpg" alt="Data Analysis - Microsoft" width="250"/>Data Analysis – M3aarf	<img src="certificates/Data Analysis _ M3aarf.jpg" alt="Data Analysis - M3aarf" width="250"/>	
-Data Science & Machine Learning – Edraak	<img src="certificates/Data Science & Machine Learning _ EDRAAK.jpg" alt="DS & ML - Edraak" width="250"/>	Intermediate Machine Learning – Kaggle	<img src="certificates/Intermediate Machine Learning _ Kaggle.jpg" alt="Intermediate ML - Kaggle" width="250"/>
-Machine Learning for Data Science Projects – IBM	<img src="certificates/Machine Learning for Data Science Projects _ IBM.jpg" alt="ML for DS Projects - IBM" width="250"/>	Machine Learning for Data Science Projects – IBM (Part 2)	<img src="certificates/Machine Learning for Data Science Projects _ IBM2.jpg" alt="ML for DS Projects - IBM2" width="250"/>
-Machine Learning with Python	<img src="certificates/Machine Learning with python.jpg" alt="ML with Python" width="250"/>
+</div>
+
+---
+
+## Selected work
+
+| Project | What it is | Built with |
+| --- | --- | --- |
+| **[TruthLens](https://github.com/Mahmoud-Mansour5/Arabic_Fake_News_Detector)** | Arabic fake-news detector: a four-tier pipeline from TF-IDF baselines to AraBERT, with a Streamlit UI | Python, scikit-learn, TensorFlow, AraBERT |
+| **[EcoGuard](https://github.com/Mahmoud-Mansour5/forest-threat-detection)** | Forest threat detection from sound: chainsaws, gunshots and fire, classical models next to a CRNN | Python, scikit-learn, PyTorch, Streamlit |
+| **[XDailyDialog](https://github.com/Mahmoud-Mansour5/xdailydialog-multilingual-dialogue-generation)** | Dialogue generation in English and Italian: Seq2Seq, a scratch Transformer and fine-tuned mT5 on one split | PyTorch, Hugging Face |
+| **[Cyber Attack Detection](https://github.com/Mahmoud-Mansour5/Cyber_Attack_Detection)** | Intrusion detection on UNSW-NB15 with a tuned linear SVM and a Streamlit dashboard | scikit-learn, Streamlit |
+| **[Hybrid Movie Recommender](https://github.com/Mahmoud-Mansour5/Hybrid-Movie-Recommendation-System)** | Content-based and collaborative filtering combined, evaluated side by side | scikit-learn, Surprise, Streamlit |
+| **[ArSL-Net](https://github.com/Mahmoud-Mansour5/Arabic-Sign-Language-CNN-Recognition)** | 28-class Arabic sign language recognition with a four-block CNN and a custom data pipeline | TensorFlow, Keras |
+| **[RFM Segmentation](https://github.com/Mahmoud-Mansour5/Online-Retail-Customer-Analytics-RFM-Segmentation)** | Retail customer analytics: cleaning, RFM scoring and clustering turned into segment strategy | pandas, scikit-learn |
+| **[Petals to the Metal](https://github.com/Mahmoud-Mansour5/petals-to-the-metal-flowers-104)** | 104-class flower classification: five classifiers and a vision-language zero-shot run on one split | PyTorch, Transformers |
+
+## What I work on
+
+- **Arabic NLP** — normalization, stemming, dialect-aware classification, transformer fine-tuning
+- **Computer vision** — anomaly detection, quality inspection, sign language recognition
+- **Applied ML on tabular data** — fraud, health risk, network intrusion, customer analytics
+- **Small, fast web apps** — static sites, PWAs and Streamlit dashboards around a model
+
+## Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+
+## Right now
+
+- **Graduation project — SmartVision:** vision-based industrial product-quality inspection. Anomaly
+  detection on the VisA benchmark with five baselines compared on one protocol, plus a demo site.
+- **Freelance:** Arabic AI-training data, and small business web apps for local clients.
+
+<details>
+<summary><b>Certifications</b> (7)</summary>
+
+| Certificate | Certificate |
+| --- | --- |
+| <img src="certificates/Data%20Analysis%20_%20Microsoft.jpg" width="300" alt="Data Analysis — Microsoft"><br>Data Analysis — Microsoft | <img src="certificates/Intermediate%20Machine%20Learning%20_%20Kaggle.jpg" width="300" alt="Intermediate Machine Learning — Kaggle"><br>Intermediate Machine Learning — Kaggle |
+| <img src="certificates/Data%20Science%20%26%20Machine%20Learning%20_%20EDRAAK.jpg" width="300" alt="Data Science & Machine Learning — Edraak"><br>Data Science & ML — Edraak | <img src="certificates/Data%20Analysis%20_%20M3aarf.jpg" width="300" alt="Data Analysis — M3aarf"><br>Data Analysis — M3aarf |
+| <img src="certificates/Machine%20Learning%20for%20Data%20Science%20Projects%20_%20IBM.jpg" width="300" alt="Machine Learning for Data Science Projects — IBM"><br>ML for DS Projects — IBM | <img src="certificates/Machine%20Learning%20for%20Data%20Science%20Projects%20_%20IBM2.jpg" width="300" alt="Machine Learning for Data Science Projects — IBM (part 2)"><br>ML for DS Projects — IBM (part 2) |
+| <img src="certificates/Machine%20Learning%20with%20python.jpg" width="300" alt="Machine Learning with Python"><br>Machine Learning with Python | |
+
+</details>
